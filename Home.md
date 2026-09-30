@@ -15,7 +15,7 @@ Welcome to the official wiki of Learn The ATC: Python Edition (LtATC: Python Edi
 - **Controls**: Provides a quick shortcut that can control your keyboard.
 
 ## Current Status
-tATC entered public beta on September 19, 2026, followed by Beta 2 on September 24, 2026.
+LtATC entered public beta on September 19, 2026, followed by Beta 2 on September 24, 2026.
 
 Current development priorities include bug fixes, stability, display-scaling improvements, simulator reliability, input behavior, accessibility, and release polish.
 
