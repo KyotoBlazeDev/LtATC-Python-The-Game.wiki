@@ -1,13 +1,14 @@
 # Known Issues on LtATC: Python The Game
-These are tracked known issues based on the current version of the status of LtATC: Python The Game. These issues may change without notice:
+These are known issues tracked for the current version of LtATC: Python The Game. These issues may change without notice:
 
 ## Features
 - Planned: Add optional sound to this feature
-- Planned: Expand the future features as planned
 
 ## Issues
-No known issues have been reported.
+No known issues have been reported. 
 
-Last updated: September 30th, 2026
+_Note_: Please use Issues to report bugs. If have any features, let know what you added in pull requests.
 
-_Note: These issues are managed by automated systems and developers as part of their responsibilities._
+Last updated: October 3rd, 2026
+
+_Note: Automated systems and developers manage these issues as part of their responsibilities._
